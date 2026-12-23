@@ -1,21 +1,58 @@
 {
   "office": {
-    "name": "",
-    "ceo": "",
+    "name": "다율최고부동산",
+    "ceo": "유정운",
     "position": "대표 공인중개사",
-    "phone": "",
-    "mobile": "",
-    "regNo": "",
+    "phone": "031-941-5300",
+    "mobile": "010-5098-0393",
+    "regNo": "41480-2022-00094",
     "bizNo": "",
-    "address": "",
-    "kakao": "",
+    "address": "경기 파주시 청암로 82, 근생2동 206호(다율동, 푸르지오파르세나)",
+    "kakao": "https://pf.kakao.com/_AtgWX",
     "slogan": "",
     "callMobile": true,
     "logo": "",
-    "photo": ""
+    "photo": "수정본.jpg"
   },
-  "area": "",
-  "color": "#1f5fd1",
-  "regions": [],
-  "groups": []
+  "area": "운정,해오름",
+  "color": "#0745b0",
+  "regions": [
+    {
+      "code": "41480",
+      "name": "경기 파주시"
+    }
+  ],
+  "groups": [
+    {
+      "name": "다율",
+      "code": "41480",
+      "dongs": [
+        "다율동"
+      ]
+    },
+    {
+      "name": "동패",
+      "code": "41480",
+      "dongs": [
+        "동패동"
+      ]
+    },
+    {
+      "name": "목동",
+      "code": "41480",
+      "dongs": [
+        "목동동"
+      ]
+    }
+  ],
+  "news": {
+    "extra": [
+      "파주",
+      "GTX",
+      "운정",
+      "푸르지오파르세나",
+      "해오름마을"
+    ]
+  },
+  "shop": true
 }
